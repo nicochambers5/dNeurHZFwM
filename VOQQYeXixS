@@ -1,0 +1,16 @@
+```python
+import random
+
+colors = ['red', 'blue', 'green', 'yellow', 'purple']
+random_color = random.choice(colors)
+
+numbers = [1, 2, 3, 4, 5]
+random_number = random.choice(numbers)
+
+if random_color == 'red' and random_number == 3:
+    print("The random color is red and the random number is 3")
+elif random_color == 'blue' or random_number == 5:
+    print("The random color is blue or the random number is 5")
+else:
+    print("The random color is not red and the random number is not 3")
+```
